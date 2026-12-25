@@ -37,6 +37,7 @@ An initial first [sketch][sketch] of ideas and content is still available.
 
 - [2026-11-25][2026-11-25] on running inkling-2-mini in the 16gb setup
 - 2026-12-24: A related talk on [agentic statistical programming with Lumen][apwl] is now available.
+- 2026-12-25: A very decent guide is provided in [Opem Models Intro][omintro].
 
 ### Suggestions
 
@@ -52,3 +53,5 @@ Dirk Eddelbuettel
 [slides]: https://eddelbuettel.github.io/talk-programming-with-local-models/talk.pdf
 [2026-11-25]: update_2026-11-25.md
 [apwl]: https://github.com/eddelbuettel/talk-agentic-programming-with-lumen
+[omintro]: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
+
